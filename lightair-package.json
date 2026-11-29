@@ -1,0 +1,49 @@
+{
+ "id": "io.github.lightair-project.first-snow",
+ "name": "First Snow",
+ "version": "1.0.0",
+ "lightair": ">=1.1 <2",
+ "licence": "MIT AND OFL-1.1",
+ "author": "Lightair",
+ "description": "A winter-holiday set: alerts, a gift-box goal, a snowfall layer that thickens with chat activity, a countdown, chat, recent events, a ticker and socials, in pine plates with a knitted trim and a lit window.",
+ "platforms": [
+  "macos",
+  "windows",
+  "ios",
+  "android"
+ ],
+ "contents": [
+  {
+   "kind": "widget",
+   "path": "widgets/snowfall"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/alerts"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/goal"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/countdown"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/recent"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/chat"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/ticker"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/socials"
+  }
+ ]
+}

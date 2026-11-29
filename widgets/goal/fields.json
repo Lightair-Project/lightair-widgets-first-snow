@@ -1,0 +1,97 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "Gifts under the tree",
+  "group": "Goal"
+ },
+ "counts": {
+  "type": "dropdown",
+  "label": "Counts",
+  "value": "follow",
+  "options": {
+   "follow": "Follows",
+   "sub": "Subs",
+   "paid": "Donations (money)",
+   "cheer": "Cheers (bits)"
+  },
+  "group": "Goal"
+ },
+ "unit": {
+  "type": "text",
+  "label": "What is counted",
+  "value": "new followers",
+  "group": "Goal"
+ },
+ "target": {
+  "type": "number",
+  "label": "Target",
+  "value": 50,
+  "min": 1,
+  "group": "Goal"
+ },
+ "startAt": {
+  "type": "number",
+  "label": "Already have",
+  "value": 0,
+  "min": 0,
+  "group": "Goal"
+ },
+ "ofWord": {
+  "type": "text",
+  "label": "Word between the numbers",
+  "value": "of",
+  "group": "Goal"
+ },
+ "countTests": {
+  "type": "checkbox",
+  "label": "Count test events",
+  "value": false,
+  "group": "Goal"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Start counting again",
+  "group": "Goal"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Palette",
+  "value": "frost",
+  "options": {
+   "frost": "Frost (pine plates)",
+   "cranberry": "Cranberry (berry plates)"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent (the palette's own when left as is)",
+  "value": "#B8274A",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 94,
+  "min": 50,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

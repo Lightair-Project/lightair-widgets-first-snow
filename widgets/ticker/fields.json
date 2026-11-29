@@ -1,0 +1,98 @@
+{
+ "showSub": {
+  "type": "checkbox",
+  "label": "Newest subscriber",
+  "value": true,
+  "group": "Ticker"
+ },
+ "showFollow": {
+  "type": "checkbox",
+  "label": "Newest follower",
+  "value": true,
+  "group": "Ticker"
+ },
+ "showTop": {
+  "type": "checkbox",
+  "label": "Top gift",
+  "value": true,
+  "group": "Ticker"
+ },
+ "showCheer": {
+  "type": "checkbox",
+  "label": "Latest cheer",
+  "value": false,
+  "group": "Ticker"
+ },
+ "seconds": {
+  "type": "number",
+  "label": "Seconds each",
+  "value": 8,
+  "min": 3,
+  "max": 60,
+  "group": "Ticker"
+ },
+ "subLabel": {
+  "type": "text",
+  "label": "Subscriber label",
+  "value": "Newest sub",
+  "group": "Words"
+ },
+ "followLabel": {
+  "type": "text",
+  "label": "Follower label",
+  "value": "Newest follow",
+  "group": "Words"
+ },
+ "topLabel": {
+  "type": "text",
+  "label": "Gift label",
+  "value": "Top gift",
+  "group": "Words"
+ },
+ "cheerLabel": {
+  "type": "text",
+  "label": "Cheer label",
+  "value": "Latest cheer",
+  "group": "Words"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Palette",
+  "value": "frost",
+  "options": {
+   "frost": "Frost (pine plates)",
+   "cranberry": "Cranberry (berry plates)"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent (the palette's own when left as is)",
+  "value": "#B8274A",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 94,
+  "min": 50,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}
